@@ -1,7 +1,7 @@
 {
- "version": "2026-12-04.1",
- "notes": "자동 업데이트 기능 추가",
+ "version": "2026-12-04.2",
+ "notes": "캐릭터 닉네임 아래에 주간 결정석 합계 표시",
  "file": "MapleBossScheduler.exe",
- "sha256": "f02f12531f543a6728ea02e9a2fe24000e8582bf0088c9a8a12721b472b38f32",
- "size": 6923264
+ "sha256": "fbd2f01a5d18560736fa355a7988b38e701b2562a6636fea01a03631920da003",
+ "size": 6923776
 }
