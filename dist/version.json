@@ -1,7 +1,13 @@
 {
- "version": "2026-12-05.1",
- "notes": "사냥수익 ON/OFF 스위치 추가 (오른쪽 위)",
+ "version": "2026-12-05.2",
+ "notes": "위쪽 요약에 '이번 주 결정석 수익금' 추가 (완료 O 보스만 합산, 남은 결정석도 표시)",
  "history": [
+  {
+   "version": "2026-12-05.2",
+   "notes": [
+    "위쪽 요약에 '이번 주 결정석 수익금' 추가 (완료 O 보스만 합산, 남은 결정석도 표시)"
+   ]
+  },
   {
    "version": "2026-12-05.1",
    "notes": [
@@ -51,6 +57,6 @@
   }
  ],
  "file": "MapleBossScheduler.exe",
- "sha256": "7b1fb8c24c95bb94327353b1e17d2db7f3b0bcc7ff907a409c2e91e7416d260c",
- "size": 6942720
+ "sha256": "e12541f921bfbe025cf2fbfcd2bf31cc91cd8f13f61fdd9e5e6d40aefc68abc2",
+ "size": 6943744
 }
