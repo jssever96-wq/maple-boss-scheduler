@@ -1,7 +1,13 @@
 {
- "version": "2026-12-24.16",
- "notes": "초대 코드를 등록해야 쓸 수 있어요 (처음 한 번만, 코드는 GongJae에게 문의)",
+ "version": "2026-12-25.1",
+ "notes": "접속 주소가 바뀌어도 그대로 쓸 수 있게 했어요",
  "history": [
+  {
+   "version": "2026-12-25.1",
+   "notes": [
+    "접속 주소가 바뀌어도 그대로 쓸 수 있게 했어요"
+   ]
+  },
   {
    "version": "2026-12-24.16",
    "notes": [
@@ -196,6 +202,10 @@
   }
  ],
  "file": "MapleBossScheduler.exe",
- "sha256": "d38aeafa85692c7562365dc764ac746cef98126a61b52212e295f91231e84acd",
- "size": 7983104
+ "sha256": "26af8c2ae17c08e9bd349351d2fc1e83ff7847fffd543bdf7c1d39024ba2bce9",
+ "size": 7990272,
+ "servers": [
+  "https://maple-boss.llkllt.workers.dev",
+  "https://maple-boss.gongjae.workers.dev"
+ ]
 }
