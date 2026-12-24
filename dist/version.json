@@ -205,7 +205,6 @@
  "sha256": "26af8c2ae17c08e9bd349351d2fc1e83ff7847fffd543bdf7c1d39024ba2bce9",
  "size": 7990272,
  "servers": [
-  "https://maple-boss.llkllt.workers.dev",
   "https://maple-boss.gongjae.workers.dev"
  ]
 }
