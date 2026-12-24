@@ -1,9 +1,9 @@
 {
- "version": "2026-12-24.15",
+ "version": "2026-12-24.16",
  "notes": "초대 코드를 등록해야 쓸 수 있어요 (처음 한 번만, 코드는 GongJae에게 문의)",
  "history": [
   {
-   "version": "2026-12-24.15",
+   "version": "2026-12-24.16",
    "notes": [
     "초대 코드를 등록해야 쓸 수 있어요 (처음 한 번만, 코드는 GongJae에게 문의)"
    ]
@@ -196,6 +196,6 @@
   }
  ],
  "file": "MapleBossScheduler.exe",
- "sha256": "0a8e65d4990051671f66f095ee415ce81152dcbca654e56bf04b23d5b479b871",
- "size": 7975424
+ "sha256": "d38aeafa85692c7562365dc764ac746cef98126a61b52212e295f91231e84acd",
+ "size": 7983104
 }
