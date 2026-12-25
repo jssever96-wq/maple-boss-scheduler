@@ -1,7 +1,14 @@
 {
- "version": "2026-12-25.1",
- "notes": "접속 주소가 바뀌어도 그대로 쓸 수 있게 했어요",
+ "version": "2026-12-26.1",
+ "notes": "사냥수익 스크린샷에서 메소·경험치·조각을 훨씬 정확하게 읽어요 / 확실하지 않은 값은 '확인해주세요'로 표시해요",
  "history": [
+  {
+   "version": "2026-12-26.1",
+   "notes": [
+    "사냥수익 스크린샷에서 메소·경험치·조각을 훨씬 정확하게 읽어요",
+    "확실하지 않은 값은 '확인해주세요'로 표시해요"
+   ]
+  },
   {
    "version": "2026-12-25.1",
    "notes": [
@@ -202,8 +209,8 @@
   }
  ],
  "file": "MapleBossScheduler.exe",
- "sha256": "26af8c2ae17c08e9bd349351d2fc1e83ff7847fffd543bdf7c1d39024ba2bce9",
- "size": 7990272,
+ "sha256": "0d88173687095de4628bf7c3fc71c70ecbf002f11aefc4e772b4c36db365f349",
+ "size": 7974912,
  "servers": [
   "https://maple-boss.gongjae.workers.dev"
  ]
