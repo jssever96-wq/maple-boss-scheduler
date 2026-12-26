@@ -1,9 +1,9 @@
 {
- "version": "2026-12-26.10",
+ "version": "2026-12-26.11",
  "notes": "사냥수익 스크린샷 인식 속도와 정확도가 개선되었습니다.",
  "history": [
   {
-   "version": "2026-12-26.10",
+   "version": "2026-12-26.11",
    "notes": [
     "사냥수익 스크린샷 인식 속도와 정확도가 개선되었습니다."
    ]
@@ -255,8 +255,8 @@
   }
  ],
  "file": "MapleBossScheduler.exe",
- "sha256": "5ec2ecbd38afe2912916edea3b10824ea6e0f94a1ed96d8d3260472a9b115e12",
- "size": 9204736,
+ "sha256": "b81aa13648db430dc3600a00ab52761cafc95f6caa1736446ee2bccd7f883531",
+ "size": 9211392,
  "servers": [
   "https://maple-boss.gongjae.workers.dev"
  ]
