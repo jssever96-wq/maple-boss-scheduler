@@ -1,9 +1,9 @@
 {
- "version": "2026-12-27.2",
+ "version": "2026-12-27.3",
  "notes": "API 등록 시 보스와 주간퀘 완료 여부가 더 빠르게 반영됩니다.",
  "history": [
   {
-   "version": "2026-12-27.2",
+   "version": "2026-12-27.3",
    "notes": [
     "API 등록 시 보스와 주간퀘 완료 여부가 더 빠르게 반영됩니다."
    ]
@@ -273,8 +273,8 @@
   }
  ],
  "file": "MapleBossScheduler.exe",
- "sha256": "3c04b333a8e117d70b3205e1c8c2a9a9a2ef7e1c5619531f9cfcab53f92487e5",
- "size": 9273344,
+ "sha256": "486d66b7e15b1cff3c984c7824372f85815e2485812e3dc9b898745ac8447568",
+ "size": 9358848,
  "servers": [
   "https://maple-boss.gongjae.workers.dev"
  ]
