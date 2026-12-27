@@ -1,7 +1,13 @@
 {
- "version": "2026-12-27.4",
- "notes": "개인정보 처리방침이 추가되었습니다. 프로그램 맨 아래에서 볼 수 있습니다.",
+ "version": "2026-12-27.5",
+ "notes": "피드백 보내기가 추가되었습니다. 불편한 점이나 원하는 기능을 보낼 수 있습니다. 캡처한 화면도 붙여넣을 수 있습니다.",
  "history": [
+  {
+   "version": "2026-12-27.5",
+   "notes": [
+    "피드백 보내기가 추가되었습니다. 불편한 점이나 원하는 기능을 보낼 수 있습니다. 캡처한 화면도 붙여넣을 수 있습니다."
+   ]
+  },
   {
    "version": "2026-12-27.4",
    "notes": [
@@ -279,8 +285,8 @@
   }
  ],
  "file": "MapleBossScheduler.exe",
- "sha256": "ff6023560e3edd2fd14443f44868f921c3b32a2d75d8b1ed33350530a8fa8dec",
- "size": 9359360,
+ "sha256": "6c8b2c4c9f0d5970d9cba3117cbf85bef97e1bd53cf1bda87c369bdc13f79c96",
+ "size": 9432576,
  "servers": [
   "https://maple-boss.gongjae.workers.dev"
  ]
