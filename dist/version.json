@@ -1,7 +1,13 @@
 {
- "version": "2026-12-28.1",
- "notes": "피드백 보내기가 추가되었습니다. 불편한 점이나 원하는 기능을 보낼 수 있습니다. 캡처한 화면도 붙여넣을 수 있습니다.",
+ "version": "2026-12-29.1",
+ "notes": "드랍템이 광휘, 익셉, 칠흑처럼 품목별로 나뉘어 나옵니다.",
  "history": [
+  {
+   "version": "2026-12-29.1",
+   "notes": [
+    "드랍템이 광휘, 익셉, 칠흑처럼 품목별로 나뉘어 나옵니다."
+   ]
+  },
   {
    "version": "2026-12-28.1",
    "notes": [
@@ -285,8 +291,8 @@
   }
  ],
  "file": "MapleBossScheduler.exe",
- "sha256": "5b3490beda8e97d87e32dd84534d69adcabaaf4312ea31686b96c564ab743952",
- "size": 9436160,
+ "sha256": "eaf39575806b7bb424a202c2f41dfa519cc97ee2f9098b4af681daa9aaa1df40",
+ "size": 9443840,
  "servers": [
   "https://maple-boss.gongjae.workers.dev"
  ]
