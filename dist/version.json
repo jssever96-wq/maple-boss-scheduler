@@ -1,9 +1,9 @@
 {
- "version": "2026-12-29.4",
+ "version": "2026-12-29.5",
  "notes": "이번 주 보스가 게임 안 메이플 스케줄러에 등록한 보스로 맞춰집니다.",
  "history": [
   {
-   "version": "2026-12-29.4",
+   "version": "2026-12-29.5",
    "notes": [
     "이번 주 보스가 게임 안 메이플 스케줄러에 등록한 보스로 맞춰집니다."
    ]
@@ -297,8 +297,8 @@
   }
  ],
  "file": "MapleBossScheduler.exe",
- "sha256": "9ec70b309a9b069d6ace841b7dd799dbbb041859b3a934fa0cce20aea2454125",
- "size": 9452544,
+ "sha256": "96a0c945ad351754829b8627af738a7173e317625d56e659b9799f9769032ef3",
+ "size": 9454592,
  "servers": [
   "https://maple-boss.gongjae.workers.dev"
  ]
