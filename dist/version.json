@@ -1,7 +1,13 @@
 {
- "version": "2026-12-29.1",
- "notes": "드랍템이 광휘, 익셉, 칠흑처럼 품목별로 나뉘어 나옵니다.",
+ "version": "2026-12-29.2",
+ "notes": "이번 주 보스가 게임 안 메이플 스케줄러에 등록한 보스로 맞춰집니다.",
  "history": [
+  {
+   "version": "2026-12-29.2",
+   "notes": [
+    "이번 주 보스가 게임 안 메이플 스케줄러에 등록한 보스로 맞춰집니다."
+   ]
+  },
   {
    "version": "2026-12-29.1",
    "notes": [
@@ -291,8 +297,8 @@
   }
  ],
  "file": "MapleBossScheduler.exe",
- "sha256": "eaf39575806b7bb424a202c2f41dfa519cc97ee2f9098b4af681daa9aaa1df40",
- "size": 9443840,
+ "sha256": "5831668ee5ce7efea0db09be0211688c776fdfa92c15df85d2d7f244b21ae3c6",
+ "size": 9448960,
  "servers": [
   "https://maple-boss.gongjae.workers.dev"
  ]
