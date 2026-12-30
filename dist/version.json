@@ -1,7 +1,14 @@
 {
- "version": "2026-12-30.2",
- "notes": "위젯에서 캐릭터의 API를 바로 연결할 수 있습니다.",
+ "version": "2026-12-30.3",
+ "notes": "월간 보스를 잡은 캐릭터가 월간 보스 목록에 자동으로 추가됩니다. / 달이 바뀌면 새 달의 월간 보스 목록이 자동으로 만들어집니다.",
  "history": [
+  {
+   "version": "2026-12-30.3",
+   "notes": [
+    "월간 보스를 잡은 캐릭터가 월간 보스 목록에 자동으로 추가됩니다.",
+    "달이 바뀌면 새 달의 월간 보스 목록이 자동으로 만들어집니다."
+   ]
+  },
   {
    "version": "2026-12-30.2",
    "notes": [
@@ -303,8 +310,8 @@
   }
  ],
  "file": "MapleBossScheduler.exe",
- "sha256": "f09d085229ebae4baea5b172eec5de0c99ffb952d373d02054631c076ef3d840",
- "size": 9462784,
+ "sha256": "f00bd2e60ebcd9c0c9943f2f33fc4fbf5634cef0ddd573e953a8980e13e8495d",
+ "size": 9464832,
  "servers": [
   "https://maple-boss.gongjae.workers.dev"
  ]
