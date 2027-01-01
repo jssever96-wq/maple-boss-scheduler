@@ -1,9 +1,9 @@
 {
- "version": "2026-12-30.3",
+ "version": "2027-01-02.1",
  "notes": "월간 보스를 잡은 캐릭터가 월간 보스 목록에 자동으로 추가됩니다. / 달이 바뀌면 새 달의 월간 보스 목록이 자동으로 만들어집니다.",
  "history": [
   {
-   "version": "2026-12-30.3",
+   "version": "2027-01-02.1",
    "notes": [
     "월간 보스를 잡은 캐릭터가 월간 보스 목록에 자동으로 추가됩니다.",
     "달이 바뀌면 새 달의 월간 보스 목록이 자동으로 만들어집니다."
@@ -310,8 +310,8 @@
   }
  ],
  "file": "MapleBossScheduler.exe",
- "sha256": "f00bd2e60ebcd9c0c9943f2f33fc4fbf5634cef0ddd573e953a8980e13e8495d",
- "size": 9464832,
+ "sha256": "eb8340cda497cd034500d79cf325732911fdabd8ad3cf91b8cd1dd219a50fdbe",
+ "size": 9476096,
  "servers": [
   "https://maple-boss.gongjae.workers.dev"
  ]
