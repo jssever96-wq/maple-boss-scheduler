@@ -1,9 +1,9 @@
 {
- "version": "2027-01-02.8",
+ "version": "2027-01-02.9",
  "notes": "위젯의 이번 달 수익이 목요일 보스 초기화 기준으로 계산됩니다.",
  "history": [
   {
-   "version": "2027-01-02.8",
+   "version": "2027-01-02.9",
    "notes": [
     "위젯의 이번 달 수익이 목요일 보스 초기화 기준으로 계산됩니다."
    ]
@@ -324,7 +324,7 @@
   }
  ],
  "file": "MapleBossScheduler.exe",
- "sha256": "467de735acf95c4e46ce4249f948bb60a80621fe1122e84daa86383812b2a63a",
+ "sha256": "9c8b9d6fbab6615369702596834190cf83a79d728eb3f6812c5ff46f62ec8eee",
  "size": 9476096,
  "servers": [
   "https://maple-boss.gongjae.workers.dev"
