@@ -1,7 +1,13 @@
 {
- "version": "2027-01-02.9",
- "notes": "위젯의 이번 달 수익이 목요일 보스 초기화 기준으로 계산됩니다.",
+ "version": "2027-01-03.1",
+ "notes": "캐릭터 추가 화면에서 이미 추가한 캐릭터의 체크를 풀어 뺄 수 있습니다.",
  "history": [
+  {
+   "version": "2027-01-03.1",
+   "notes": [
+    "캐릭터 추가 화면에서 이미 추가한 캐릭터의 체크를 풀어 뺄 수 있습니다."
+   ]
+  },
   {
    "version": "2027-01-02.9",
    "notes": [
@@ -324,7 +330,7 @@
   }
  ],
  "file": "MapleBossScheduler.exe",
- "sha256": "9c8b9d6fbab6615369702596834190cf83a79d728eb3f6812c5ff46f62ec8eee",
+ "sha256": "d3e87f3c5e5ee91582f4e2b5516a5e43244a037ef29342fea9bf1b410f4d2986",
  "size": 9476096,
  "servers": [
   "https://maple-boss.gongjae.workers.dev"
